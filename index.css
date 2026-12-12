@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #050816;
+    --bg-secondary: #0b1020;
+    --accent-electric: #2563eb;
+    --accent-neon: #38bdf8;
+    --accent-violet: #8b5cf6;
+    --text-primary: #ffffff;
+    --text-muted: #94a3b8;
+    --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+    --font-heading: "Sora", system-ui, -apple-system, sans-serif;
+    --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  }
+
+  html {
+    background-color: #050816;
+    color: #ffffff;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #050816;
+    color: #ffffff;
+    min-height: 100vh;
+    overflow-x: clip;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-sans-body {
+  font-family: var(--font-sans);
+}
+
+/* Subtle architectural cyber grid */
+.bg-agency-grid {
+  background-size: 56px 56px;
+  background-image:
+    linear-gradient(to right, rgba(56, 189, 248, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(37, 99, 235, 0.055) 1px, transparent 1px);
+}
+
+/* Noise film grain overlay for depth */
+.bg-noise-subtle {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Animated luminous gradient text */
+@keyframes gradient-shift {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.text-gradient-agency {
+  background: linear-gradient(120deg, #ffffff 0%, #38bdf8 38%, #2563eb 68%, #8b5cf6 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gradient-shift 8s ease infinite;
+}
+
+.text-gradient-static {
+  background: linear-gradient(135deg, #38bdf8 0%, #2563eb 52%, #8b5cf6 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Glassmorphism surfaces */
+.glass-panel {
+  background: linear-gradient(145deg, rgba(11, 16, 32, 0.82), rgba(5, 8, 22, 0.7));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(148, 163, 184, 0.14);
+}
+
+.glass-panel-hover {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(56, 189, 248, 0.38);
+  box-shadow:
+    0 20px 50px -15px rgba(37, 99, 235, 0.25),
+    0 0 32px -12px rgba(56, 189, 248, 0.22);
+}
+
+/* Rotating gradient ring for founder avatar & spotlight cards */
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 12s linear infinite;
+}
+
+@keyframes float-gentle {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float-gentle {
+  animation: float-gentle 6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .text-gradient-agency,
+  .animate-spin-slow,
+  .animate-float-gentle {
+    animation: none !important;
+  }
+}
+
+/* Accessible focus ring */
+:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+}
+::-webkit-scrollbar-track {
+  background: #050816;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #2563eb, #8b5cf6);
+  border-radius: 999px;
+  border: 2px solid #050816;
+}

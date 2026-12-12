@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="wts-grad" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="wts-bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1020"/>
+      <stop offset="100%" stop-color="#050816"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#wts-bg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="url(#wts-grad)" stroke-opacity="0.65" stroke-width="2"/>
+  <path d="M14 21L21.5 43L28.5 27L35.5 43L43 21" stroke="url(#wts-grad)" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="49" cy="22" r="3.5" fill="#38BDF8"/>
+  <path d="M46 31.5H52" stroke="#8B5CF6" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M49 31.5V43" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
